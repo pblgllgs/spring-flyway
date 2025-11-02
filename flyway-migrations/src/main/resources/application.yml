@@ -1,0 +1,24 @@
+
+spring:
+  flyway:
+    enabled: true
+  datasource:
+    url: jdbc:mysql://localhost:3306/db_flyway
+    username: root
+    password: password
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    database-platform: org.hibernate.dialect.MySQLDialect
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        show_sql: true
+        format_sql: true
+    database: mysql
+
+logging:
+  level:
+    org:
+      hibernate:
+        SQL: debug
